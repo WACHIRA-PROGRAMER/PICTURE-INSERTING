@@ -1,0 +1,19 @@
+html{
+    font-size:22px ;
+
+}
+body{
+    background-color: rgb(161, 129, 129);
+    color:rgb(49, 5, 245);
+
+}
+a:visited{
+    color: aliceblue;
+}
+
+table,tr,th,td,caption{
+    border: 1px solid #0603e0;
+    font-family: 'Courier New', Courier, monospace;
+    border-collapse: collapse;
+    padding: 0.5rem;
+}
